@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registration Page</title>
+</head>
+<body>
+    <center>
+    <h3>Registration Form</h3>
+    <form action="index.html">
+    <table border="1" cellpadding="6" cellspacing="0">
+      <tr>
+        <td><label for="fullname">Full Name</label></td>
+        <td><input type="text" id="fullname" name="fullname" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="email">Email</label></td>
+        <td><input type="email" id="email" name="email" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="password">Password</label></td>
+        <td><input type="password" id="password" name="password" required></td>
+      </tr>
+
+      <tr>
+        <td><label for="phone">Phone</label></td>
+        <td><input type="tel" id="phone" name="phone"></td>
+      </tr>
+
+      <tr>
+        <td><label for="age">Age</label></td>
+        <td><input type="number" id="age" name="age" min="1" max="120"></td>
+      </tr>
+
+      <tr>
+        <td>Gender</td>
+        <td>
+          <input type="radio" id="gender_m" name="gender" value="Male">
+          <label for="gender_m">Male</label>
+          <input type="radio" id="gender_f" name="gender" value="Female">
+          <label for="gender_f">Female</label>
+          <input type="radio" id="gender_o" name="gender" value="Other">
+          <label for="gender_o">Other</label>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="course">Select Course</label></td>
+        <td>
+          <select id="course" name="course">
+            <option value="">-- choose --</option>
+            <option value="html">HTML Basics</option>
+            <option value="js">JavaScript Essentials</option>
+            <option value="java">Java Programming</option>
+            <option value="db">Databases</option>
+          </select>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="startdate">Preferred Start Date</label></td>
+        <td><input type="date" id="startdate" name="startdate"></td>
+      </tr>
+
+      <tr>
+        <td><label for="address">Address</label></td>
+        <td><textarea id="address" name="address" rows="4" cols="30"></textarea></td>
+      </tr>
+
+      <tr>
+        <td>Interests</td>
+        <td>
+          <input type="checkbox" id="interest1" name="interest" value="web">
+          <label for="interest1">Web</label>
+          <input type="checkbox" id="interest2" name="interest" value="mobile">
+          <label for="interest2">Mobile</label>
+          <input type="checkbox" id="interest3" name="interest" value="data">
+          <label for="interest3">Data</label>
+        </td>
+      </tr>
+
+      <tr>
+        <td><label for="agree">Terms</label></td>
+        <td>
+          <input type="checkbox" id="agree" name="agree" required>
+          <label for="agree">I agree to the terms and conditions</label>
+        </td>
+      </tr>
+
+      <tr>
+        <td colspan="2" align="center">
+          <input type="submit" value="Register">
+          <input type="reset" value="Reset">
+        </td>
+      </tr>
+    </table>
+  </form>
+  </center>
+</body>
+</html>
